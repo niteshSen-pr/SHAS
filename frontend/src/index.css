@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* Glassmorphism card style */
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl rounded-2xl;
+  }
+  
+  .glass-nav {
+    @apply bg-white/80 backdrop-blur-lg border-b border-white/20 shadow-sm sticky top-0 z-50;
+  }
+
+  /* Form Inputs */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-200 bg-white/50 focus:bg-white focus:ring-2 focus:ring-brand-500 focus:border-transparent outline-none transition-all duration-200;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply bg-brand-500 text-white font-medium px-6 py-3 rounded-xl shadow-lg shadow-brand-500/30 hover:bg-brand-600 hover:shadow-brand-500/50 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-slate-700 font-medium px-6 py-3 rounded-xl border border-slate-200 shadow-sm hover:bg-slate-50 hover:shadow hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200;
+  }
+}
